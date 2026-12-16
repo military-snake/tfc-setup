@@ -11,6 +11,8 @@ These files are for setting up a more beginner-friendly Team Fortress Classic ex
 2. Place `mytimer.wav` in `C:\Program Files (x86)\Steam\steamapps\common\Half-Life\tfc\sound\vox`
 3. Place `timer.wav` in `C:\Program Files (x86)\Steam\steamapps\common\Half-Life\tfc\sound\weapons` (REPLACE existing `timer.wav`)
 
+If you are using the `tfc-setup.zip` file, simply extract that file to `C:\Program Files (x86)\Steam\steamapps\common\Half-Life` and allow any files that require an overwrite or replacement to do so. This will most likely occur for the `timer.wav` file, but it could also happen for the `userconfig.cfg` file.
+
 I hope this helps people get into Team Fortress Classic a bit easier. It's a great game, and I want people to play more of it. It deserves to be preserved and maintained.
 
 Any questions can be emailed to me at militarysnake17@gmail.com
