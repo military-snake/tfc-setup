@@ -17,4 +17,4 @@ I hope this helps people get into Team Fortress Classic a bit easier. It's a gre
 
 Any questions can be emailed to me at militarysnake17@gmail.com
 
-# --M. Snake
+## --M. Snake
